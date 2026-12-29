@@ -1,6 +1,6 @@
 # Widefield Research
 
-**Independent Scientific AI Research Institute · Sydney, Australia**
+**Independent Scientific Research Institute · Sydney, Australia**
 
 Widefield Research screens overlooked, open public archives — bare-earth airborne LiDAR, national geophysical surveys, historical 78 rpm shellac transfers, digitized medieval European book bindings, and museum collections — using pre-registered `SHA-256` criteria locks, hard negative controls, and isolated zero-context adversarial auditing.
 
